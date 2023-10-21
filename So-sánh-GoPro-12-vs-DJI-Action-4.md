@@ -17,3 +17,4 @@ Chế độ chuyên nghiệp: Bao gồm các tính năng của chế độ cơ b
 Đánh giá chung
 Tóm lại, khi so sánh chế độ màu trên GoPro 12 vs DJI Action 4 thì mỗi dòng sẽ có những chế độ màu và tính năng khác nhau, mỗi dòng sẽ có những chế độ màu đặc trưng của riêng mình.
 Xem thêm: https://htcamera.htskys.com/blog-gopro/so-sanh-gopro-12-vs-action-4-camera-hanh-dong-nao-tot-nhat/
+#sosanhgopro12vsdjiaction4, #goprohero12vsaction4, #gopro12vadjiaction4, #htcamera, #gopro12, #djiaction4
